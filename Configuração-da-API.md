@@ -43,6 +43,7 @@ Após instalar o JWT, as dependencias do composer, os enuns e as exceptions
 php artisan serve
 
 **criar o banco**
+
 php artisan migrate
 
 Só começar a desenvolver.
