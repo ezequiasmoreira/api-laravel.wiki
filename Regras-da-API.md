@@ -25,6 +25,23 @@ Um usuário de perfil **USUARIO**, pode alterar e excluir seu perfil.
 
 Obs: não é permitido adicionar usuários com e-mail duplicados.
 
+### Interesses
+
+Os Interesses são criado quando um usuário com perfil de **USUARIO** é cadastrado, são cadastrado 10 interesses:
+
+(Supermercados, 		
+Sapataria,				
+Farmácia,				
+Papelaria,				
+Cosméticos,			
+Material de construção,	
+Salão de beleza,		
+Automóveis,				
+Alimentação,			
+Joalheria)
+
+Iniciantemente o status de cada interesse é zero (inativo), estes interesses pode ter o status alterado para um (ativo).			
+
 ### Funcionários
 
 Um funcionário é criado quando um usuário cria uma empresa sendo assim este funcionário se torna o funcionário proprietário, visto tem vinculo direto com a empresa, a segunda forma de criar funcionário é quando proprietário cria um funcionário, quando é realizado esta ação, automaticamente é criado um usuário com perfil de FUNCIONÁRIO, um funcionário que está vinculado ao usuário que foi criado e a empresa do proprietário que criou o funcionário.
@@ -34,6 +51,8 @@ Como os usuários que tem perfil de funcionário estão vinculado a uma empresa 
 
 ### Empresas
 
- 
+Empresa só pode ser criada por usuário com perfil de **USUARIO** e só pode ser excluída e alterada pelo usuário que criou, ao excluir uma empresa também é todos os usuário e funcionários vinculado a empresa.
+
+
 
 
