@@ -27,23 +27,23 @@ composer require myclabs/php-enum
 composer require sentry/sentry-laravel
 
 
-Após instalar o JWT, as dependencias do composer, os enuns e as exceptions
+Após instalar o JWT, as dependencias do composer, os enuns e as exceptions, deve realizar os passos abaixo
 
-4° iniciar o servidor do xampp
+a) iniciar o servidor do xampp
 
-5° acessar o phpmyadmin em http://localhost
+b) acessar o phpmyadmin em http://localhost
 
-6° criar um banco de dados
+c) criar um banco de dados
 
-7° no projeto copiar o arquivo .envexemplo para um arquivo chamado .env e alterar o nome do banco de dados para o banco que foi criado.
+d) no projeto copiar o arquivo .envexemplo para um arquivo chamado .env e alterar o nome do banco de dados para o banco que foi criado.
 
-
-**Executar o projeto**
-
-php artisan serve
 
 **criar o banco**
 
 php artisan migrate
+
+**Executar o projeto**
+
+php artisan serve
 
 Só começar a desenvolver.
