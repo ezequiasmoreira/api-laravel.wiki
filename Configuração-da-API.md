@@ -1,4 +1,4 @@
-Para configurar o projeto é necessário seguir os passos abaixo:
+**Para configurar o projeto é necessário seguir os passos abaixo:**
 
 1° baixar a versão mais atual do xampp ( já vem com o php 7) https://www.apachefriends.org/pt_br/download.html
 
