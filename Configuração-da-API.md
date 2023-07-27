@@ -21,6 +21,7 @@
 5° Instalar dependências para usar os enunshttps://github.com/myclabs/php-enum
 
 composer require myclabs/php-enum 
+composer require bensampo/laravel-enum
 
 6° Instalar dependências para usar os exceptions  https://sentry.io/for/laravel/?utm_source=google&utm_medium=cpc&utm_campaign=9779875598&content=446045252099&utm_term=+laravel%20+exceptions&gclid=Cj0KCQjw6ar4BRDnARIsAITGzlB_yKAkE2Uh4PJI-G6T05gSNhdJn7kQqLyWRnF2599z1h4mWHEPEesaAsZNEALw_wcB
 
