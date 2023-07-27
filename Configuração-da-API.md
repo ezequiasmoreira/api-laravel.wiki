@@ -24,6 +24,9 @@ composer require myclabs/php-enum
 
 6° Instalar dependências para usar os exceptions  https://sentry.io/for/laravel/?utm_source=google&utm_medium=cpc&utm_campaign=9779875598&content=446045252099&utm_term=+laravel%20+exceptions&gclid=Cj0KCQjw6ar4BRDnARIsAITGzlB_yKAkE2Uh4PJI-G6T05gSNhdJn7kQqLyWRnF2599z1h4mWHEPEesaAsZNEALw_wcB
 
+7º Instalar o cors para usar a api 
+composer require fruitcake/laravel-cors
+
 composer require sentry/sentry-laravel
 
 
